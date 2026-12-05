@@ -15,8 +15,8 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 # ====== CONFIGURAÇÃO GERAL ======
 DOMINIO   = "https://clau219.github.io/casas-pipa"   # troque por "https://www.casafridapipa.com.br" quando o domínio estiver registrado e ligado
 MARCA     = "Casas em Pipa"
-WHATSAPP  = "5584996011991"                    # só números, com 55 + DDD
-TELEFONE  = "+55 84 99601-1991"
+WHATSAPP  = "5584991118864"                    # só números, com 55 + DDD
+TELEFONE  = "+55 84 99111-8864"
 EMAIL     = os.environ.get("SITE_EMAIL", "")   # opcional: defina SITE_EMAIL para mostrar um e-mail no site
 INSTAGRAM = "casafridapipa"
 ANFITRIAO = "Claudio Roberto"
