@@ -315,3 +315,8 @@ dialog.lb::backdrop{background:rgba(15,10,7,.9)}
 .mt{margin-top:24px}
 .muted{color:var(--muted)}
 .note{font-size:.88rem;color:var(--muted)}
+
+/* aviso no topo */
+.aviso{background:var(--terracota-dark);color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;padding:10px 16px;text-align:center}
+.aviso p{margin:0;font-weight:600;line-height:1.35}
+.aviso p a{color:#fff}

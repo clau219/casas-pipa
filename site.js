@@ -119,4 +119,8 @@
       gc.textContent = Math.min(total, Math.round(gg.scrollLeft / w) + 1) + " / " + total;
     }, { passive: true });
   }
+
+  /* ---- aviso com data para sumir ---- */
+  var av = document.querySelector(".aviso");
+  if (av && new Date() > new Date(av.dataset.ate + "T23:59:59-03:00")) av.remove();
 })();

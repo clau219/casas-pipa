@@ -55,7 +55,7 @@ CASAS = [
     "piscina": True,
     "nota": "4,9", "airbnb": "https://www.airbnb.com.br/rooms/28283599",
     "hero": "terracota-varanda-gourmet", "card": "terracota-jardim",
-    "comodidades": ["Piscina privativa", "Varanda gourmet com mesa para 8", "Ar-condicionado nos quartos",
+    "comodidades": ["Piscina privativa", "Varanda gourmet com mesa para 8", "Deck de madeira com pergolado", "Ar-condicionado nos quartos",
                      "Cozinha completa com bancada", "Wi-Fi", "Smart TV", "Jardim gramado",
                      "Vaga para 1 carro", "Roupa de cama e banho"],
     "bom_saber": ["A piscina é limpa às segundas, quartas e sextas."],
@@ -66,7 +66,12 @@ CASAS = [
     ],
     "fotos": [("terracota-varanda-gourmet", "Varanda gourmet com mesa de jantar ao lado da piscina da Casa Terracota"),
               ("terracota-piscina", "Piscina e varanda gourmet da Casa Terracota em Pipa"),
+              ("terracota-deck-pergolado", "Deck de madeira com pergolado e cadeiras, de frente para a mata"),
               ("terracota-fachada", "Fachada com cobogós terracota no Condomínio Pipa Natureza"),
+              ("terracota-cozinha-piscina", "Cozinha e sala abertas para a varanda e a piscina"),
+              ("terracota-suite-deck", "Suíte com 2 camas de solteiro e saída para o deck"),
+              ("terracota-suite-deck-2", "Outra suíte com 2 camas de solteiro e saída para o deck"),
+              ("terracota-deck-mata", "Deck de madeira com vista para a mata atlântica"),
               ("terracota-piscina-cobogo", "Piscina, gramado e cobogó terracota"),
               ("terracota-sala-cozinha", "Sala integrada à cozinha, aberta para o jardim"),
               ("terracota-cozinha", "Cozinha completa com bancada vermelha"),
@@ -327,6 +332,17 @@ def jsonld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + '</script>'
 
 # ====== MOLDURA ======
+# Aviso no topo de todas as páginas. Alugou? Troque por AVISO = None, rode este arquivo e publique.
+# "ate": depois desta data o aviso some sozinho (site.js).
+AVISO = {"texto": "Réveillon em Pipa: a Casa Terracota está livre de 27/12 a 03/01", "botao": "Consultar no WhatsApp", "ate": "2026-12-30",
+         "msg": "Olá! Vim pelo site e quero saber o valor da Casa Terracota no Réveillon (27/12 a 03/01). Somos ___ pessoas."}
+
+def aviso():
+    if not AVISO:
+        return ""
+    return (f'<div class="aviso" data-ate="{AVISO["ate"]}"><p><a href="casa-terracota.html">{e(AVISO["texto"])}</a></p>'
+            f'<a class="btn sm light" href="{wa(AVISO["msg"])}" rel="nofollow">{e(AVISO["botao"])}</a></div>\n')
+
 NAV = [("./#casas", "As casas", "index"), ("estadia.html", "A estadia", "estadia"),
        ("estadia.html#chegada", "Como chegar", None), ("./#duvidas", "Dúvidas", None), ("#contato", "Contato", None)]
 
@@ -355,7 +371,7 @@ def head(title, desc, path, og_img, ld, atual="", preload=""):
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="top">
+{aviso()}<header class="top">
   <div class="wrap">
     <a class="logo" href="./" aria-label="{MARCA} – início">{LOGO}<span class="txt">Casas em <span>Pipa</span></span></a>
     <nav class="menu" aria-label="Menu principal">{nav}</nav>
