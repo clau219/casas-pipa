@@ -334,8 +334,8 @@ def jsonld(obj):
 # ====== MOLDURA ======
 # Aviso no topo de todas as páginas. Alugou? Troque por AVISO = None, rode este arquivo e publique.
 # "ate": depois desta data o aviso some sozinho (site.js).
-AVISO = {"texto": "Réveillon em Pipa: Casa Terracota livre de 27/12 a 03/01, R$ 14.000 pelas 7 noites", "botao": "Consultar no WhatsApp", "ate": "2026-12-30",
-         "msg": "Olá! Vim pelo site e tenho interesse na Casa Terracota no Réveillon (27/12 a 03/01, R$ 14.000). Somos ___ pessoas."}
+AVISO = {"texto": "Réveillon em Pipa: Casa Terracota livre, de 4 noites (R$ 8.000) a 7 noites (R$ 14.000)", "botao": "Consultar no WhatsApp", "ate": "2026-12-30",
+         "msg": "Olá! Vim pelo site e tenho interesse na Casa Terracota no Réveillon (27/12 a 03/01). Queremos ___ noites (R$ 2.000 por noite, de 4 a 7) e somos ___ pessoas."}
 
 def aviso():
     if not AVISO:
