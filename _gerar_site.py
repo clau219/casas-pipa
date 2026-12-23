@@ -23,7 +23,7 @@ ANFITRIAO = "Claudio Roberto"
 ENDERECO  = {"rua": "Condomínio Pipa Natureza, Quinta do Sol", "cidade": "Tibau do Sul",
              "uf": "RN", "cep": "59178-000", "pais": "BR", "bairro": "Praia da Pipa"}
 GEO       = (-6.229008, -35.072477)            # do link de mapa do cartão de boas-vindas
-CHECKIN, CHECKOUT = "14:00", "11:00"
+CHECKIN, CHECKOUT = "14:00", "10:00"
 MIN_NOITES = 2                                 # mesma regra configurada no Stays
 NOTAS_DATA = "nov/2026"                        # quando as notas do Airbnb abaixo foram conferidas
 HOJE = datetime.date.today().isoformat()
