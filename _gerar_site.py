@@ -31,7 +31,7 @@ HOJE = datetime.date.today().isoformat()
 # ====== PENDENTE — preencha quando tiver a informação ======
 # Enquanto estiver vazio, o item NÃO aparece no site (nada é inventado).
 PENDENTE = {
-    "formas_pagamento": "Pagamento por Pix, transferência ou cartão de crédito. Para confirmar a reserva, paga-se um sinal de 50%; o restante, até 7 dias antes da entrada.",
+    "formas_pagamento": "Pagamento por Pix, transferência ou cartão de crédito. Na reserva direta, o valor total é pago para confirmar a reserva.",
     "politica_cancelamento": "Cancelamento até 30 dias antes da entrada: reembolso integral. Entre 30 e 7 dias antes: reembolso de 50% do valor pago. A menos de 7 dias da entrada: sem reembolso.",
     "animais": "Animais de estimação são bem-vindos, com taxa única de R$ 150 por estadia. Animais de serviço não pagam. Avise ao reservar.",
     "taxa_limpeza": "Sem taxa de limpeza na reserva direta.",
@@ -104,7 +104,7 @@ CASAS = [
                      "Suíte com cama king", "Ar-condicionado e ventilador de teto", "TV 50\" e Chromecast",
                      "Adega de vinhos", "Air fryer, cafeteira e forno elétrico", "Wi-Fi",
                      "Vaga para 1 carro", "Roupa de cama e banho"],
-    "bom_saber": [],
+    "bom_saber": ["A diária vale para até 6 pessoas. A 7ª e a 8ª pessoa pagam R$ 150 cada uma, por dia."],
     "texto": [
       "A Casa Frida é uma hospedagem em Pipa com personalidade: cores, arte e uma área externa feita para aproveitar o clima do Rio Grande do Norte o ano inteiro.",
       "São 3 suítes — uma com cama king, uma com cama queen e uma com camas de solteiro — e 3,5 banheiros, para até 8 hóspedes. A varanda tem churrasqueira de inox e mesa redonda para 6, de frente para a piscina.",
